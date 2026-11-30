@@ -1,6 +1,6 @@
-{% set python_min = "3.10" %}
+{% set python_min = "3.11" %}
 {% set name = "oop-ext" %}
-{% set version = "2.3.3" %}
+{% set version = "2.4.1" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 0ef3b2200ace96939be87347e6e3f5b166faeb2adcae44d5a72f02d1c576b4cb
+  sha256: 980248287e659bafa36d8fe1968ef830404b3f871eb9fabd923aee812038431c
 
 build:
   noarch: python
